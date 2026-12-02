@@ -22,7 +22,7 @@ Both streams mix inside the ejector, and the mixed flow passes through the diver
 *Figure: Three-dimensional geometry of the gaseous ejector.*
 
 ## Project Files
-- `Equation_solver__jet_pump_2.m.txt` – MATLAB program for ejector calculations.
+- `Equation_solver__jet_pump_2.m` – MATLAB program for ejector calculations.
 - `Ejector_Geometry.png` – Ejector geometry representation.
 
 ## Software Used
